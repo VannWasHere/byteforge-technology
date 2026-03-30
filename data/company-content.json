@@ -1,0 +1,142 @@
+{
+  "company": {
+    "name": "Byteforge Technology",
+    "tagline": "Engineering trusted digital platforms for ambitious businesses.",
+    "description": "We design, build, and scale secure software products for startups, enterprises, and public institutions across Southeast Asia.",
+    "location": "Kuala Lumpur, Malaysia",
+    "email": "hello@byteforge.tech"
+  },
+  "navigation": [
+    { "label": "Services", "href": "#services" },
+    { "label": "Projects", "href": "#projects" },
+    { "label": "Team", "href": "#team" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "hero": {
+    "badge": "Trusted Product Engineering Partner",
+    "headline": "Build resilient software that customers and stakeholders trust.",
+    "subheadline": "Byteforge Technology helps organizations launch modern web platforms, streamline operations, and increase revenue with measurable outcomes.",
+    "detail": "From enterprise architecture and cloud reliability to product design and growth analytics, our integrated teams execute end-to-end delivery with governance, speed, and measurable ROI.",
+    "highlights": [
+      "C-suite reporting from day one with transparent milestones and risk logs.",
+      "Security-first engineering standards aligned with enterprise procurement requirements.",
+      "Cross-functional squads that move from strategy to production without handoff gaps."
+    ]
+  },
+  "stats": [
+    { "label": "Projects Delivered", "value": "46+" },
+    { "label": "Client Retention Rate", "value": "92%" },
+    { "label": "Average Delivery Speed", "value": "2.3x faster" },
+    { "label": "Uptime Achieved", "value": "99.95%" }
+  ],
+  "services": [
+    {
+      "title": "Product Engineering",
+      "description": "From idea to production-ready SaaS products with scalable architecture and clean UX.",
+      "icon": "code"
+    },
+    {
+      "title": "Cloud Modernization",
+      "description": "Migrate legacy systems into secure cloud infrastructure with automated delivery pipelines.",
+      "icon": "cloud"
+    },
+    {
+      "title": "Security & Compliance",
+      "description": "Implement enterprise-grade controls, audits, and security best practices from day one.",
+      "icon": "shield"
+    },
+    {
+      "title": "Growth Analytics",
+      "description": "Build real-time data dashboards and KPI pipelines to support strategic decisions.",
+      "icon": "chart"
+    }
+  ],
+  "projects": [
+    {
+      "name": "FinCore Treasury Portal",
+      "industry": "Financial Services",
+      "description": "Rebuilt an internal treasury workflow platform used by regional finance teams.",
+      "impact": "Reduced manual processing time by 67% and lowered reporting errors by 41%.",
+      "tags": ["Next.js", "Node.js", "PostgreSQL", "Role-based Access"]
+    },
+    {
+      "name": "MediBridge Care Hub",
+      "industry": "Healthcare",
+      "description": "Developed a patient engagement platform integrating appointment, billing, and teleconsultation modules.",
+      "impact": "Increased online booking conversion by 34% in the first 5 months.",
+      "tags": ["React", "Microservices", "API Integration", "Analytics"]
+    },
+    {
+      "name": "LogiFlow Dispatch Suite",
+      "industry": "Logistics",
+      "description": "Created a live fleet dispatch and route-optimization system for multi-city operations.",
+      "impact": "Improved on-time deliveries by 22% and reduced fuel cost by 14%.",
+      "tags": ["Real-time Tracking", "Map APIs", "Automation", "Ops Dashboard"]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Aina Yusuf",
+      "role": "COO, Eastline Capital",
+      "quote": "Byteforge is one of the rare partners that combines technical depth with strong business understanding."
+    },
+    {
+      "name": "Daniel Tan",
+      "role": "Head of Product, NovaClinics",
+      "quote": "The team delivered on schedule, handled compliance concerns confidently, and exceeded quality expectations."
+    },
+    {
+      "name": "Farah Kamil",
+      "role": "VP Operations, MetroTransit Group",
+      "quote": "Our internal systems became significantly more stable and easier to scale after Byteforge led the modernization."
+    },
+    {
+      "name": "Leonard Goh",
+      "role": "Director of Technology, ShipRight Global",
+      "quote": "Byteforge transformed fragmented workflows into one platform our teams now rely on every day."
+    }
+  ],
+  "clients": [
+    { "name": "Eastline Capital", "logoMark": "EC" },
+    { "name": "NovaClinics", "logoMark": "NC" },
+    { "name": "ShipRight Global", "logoMark": "SG" },
+    { "name": "Atlas Commerce", "logoMark": "AC" },
+    { "name": "MetroTransit Group", "logoMark": "MT" },
+    { "name": "Verdant Utilities", "logoMark": "VU" },
+    { "name": "Northstar Insurance", "logoMark": "NI" },
+    { "name": "PeakGrid Energy", "logoMark": "PG" }
+  ],
+  "team": [
+    {
+      "name": "Irfan Rahman",
+      "role": "Chief Executive Officer",
+      "bio": "Leads product strategy and enterprise partnerships with 12+ years in software delivery."
+    },
+    {
+      "name": "Melissa Chong",
+      "role": "Chief Technology Officer",
+      "bio": "Architects secure cloud systems and mentors engineering teams on performance and reliability."
+    },
+    {
+      "name": "Hakim Zulkifli",
+      "role": "Lead Product Designer",
+      "bio": "Designs conversion-focused digital experiences with strong accessibility and UX standards."
+    },
+    {
+      "name": "Nadia Suraya",
+      "role": "Engineering Manager",
+      "bio": "Owns development execution, quality assurance processes, and cross-functional collaboration."
+    },
+    {
+      "name": "Jason Lim",
+      "role": "Head of Data Solutions",
+      "bio": "Builds data platforms and actionable dashboards for finance, healthcare, and logistics clients."
+    }
+  ],
+  "contactCta": {
+    "title": "Planning your next software project?",
+    "description": "Let us help you scope, build, and launch with confidence.",
+    "primaryActionText": "Book a Strategy Call",
+    "secondaryActionText": "View Capability Deck"
+  }
+}
